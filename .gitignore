@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.Python
+.DS_Store
+*.egg-info/
+dist/
+build/
+Ultralytics/
+runs/
+
+# веса моделей качаются сами, в репо не кладём
+*.pt
+*.pth
+whisper_models/
+
+# сырые медиа тяжёлые — после collect/decompose появляются снова
+data/videos/*
+!data/videos/.gitkeep
+data/audio/*
+!data/audio/.gitkeep
+data/frames/*
+!data/frames/.gitkeep
