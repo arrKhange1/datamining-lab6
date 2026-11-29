@@ -1,0 +1,106 @@
+{
+  "video_id": "local_sports",
+  "sample_rate": 16000,
+  "rms": [
+    {
+      "t": 0.0,
+      "rms": 0.15421
+    },
+    {
+      "t": 0.5,
+      "rms": 0.12984
+    },
+    {
+      "t": 1.0,
+      "rms": 0.14967
+    },
+    {
+      "t": 1.5,
+      "rms": 0.08816
+    },
+    {
+      "t": 2.0,
+      "rms": 0.01756
+    },
+    {
+      "t": 2.5,
+      "rms": 0.15538
+    },
+    {
+      "t": 3.0,
+      "rms": 0.14149
+    },
+    {
+      "t": 3.5,
+      "rms": 0.09017
+    },
+    {
+      "t": 4.0,
+      "rms": 0.10901
+    },
+    {
+      "t": 4.5,
+      "rms": 0.01856
+    },
+    {
+      "t": 5.0,
+      "rms": 0.12794
+    },
+    {
+      "t": 5.5,
+      "rms": 0.13209
+    },
+    {
+      "t": 6.0,
+      "rms": 0.07217
+    },
+    {
+      "t": 6.5,
+      "rms": 0.0478
+    },
+    {
+      "t": 7.0,
+      "rms": 0.12872
+    },
+    {
+      "t": 7.5,
+      "rms": 0.14898
+    },
+    {
+      "t": 8.0,
+      "rms": 0.09828
+    },
+    {
+      "t": 8.5,
+      "rms": 0.04871
+    }
+  ],
+  "transcript": {
+    "language": "en",
+    "text": "The football match starts on the green field. Players pass the ball and run fast. The goalkeeper catches the ball. Fans cheer in the stadium.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.62,
+        "text": "The football match starts on the green field."
+      },
+      {
+        "start": 2.62,
+        "end": 5.28,
+        "text": "Players pass the ball and run fast."
+      },
+      {
+        "start": 5.28,
+        "end": 7.2,
+        "text": "The goalkeeper catches the ball."
+      },
+      {
+        "start": 7.2,
+        "end": 8.84,
+        "text": "Fans cheer in the stadium."
+      }
+    ],
+    "empty": false,
+    "model": "base"
+  }
+}

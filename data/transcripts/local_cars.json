@@ -1,0 +1,127 @@
+{
+  "video_id": "local_cars",
+  "sample_rate": 16000,
+  "rms": [
+    {
+      "t": 0.0,
+      "rms": 0.13909
+    },
+    {
+      "t": 0.5,
+      "rms": 0.09468
+    },
+    {
+      "t": 1.0,
+      "rms": 0.00951
+    },
+    {
+      "t": 1.5,
+      "rms": 0.16403
+    },
+    {
+      "t": 2.0,
+      "rms": 0.12049
+    },
+    {
+      "t": 2.5,
+      "rms": 0.12681
+    },
+    {
+      "t": 3.0,
+      "rms": 0.04998
+    },
+    {
+      "t": 3.5,
+      "rms": 0.14849
+    },
+    {
+      "t": 4.0,
+      "rms": 0.1575
+    },
+    {
+      "t": 4.5,
+      "rms": 0.10862
+    },
+    {
+      "t": 5.0,
+      "rms": 0.08918
+    },
+    {
+      "t": 5.5,
+      "rms": 0.00803
+    },
+    {
+      "t": 6.0,
+      "rms": 0.1234
+    },
+    {
+      "t": 6.5,
+      "rms": 0.11896
+    },
+    {
+      "t": 7.0,
+      "rms": 0.06611
+    },
+    {
+      "t": 7.5,
+      "rms": 0.00818
+    },
+    {
+      "t": 8.0,
+      "rms": 0.16196
+    },
+    {
+      "t": 8.5,
+      "rms": 0.17797
+    },
+    {
+      "t": 9.0,
+      "rms": 0.15298
+    },
+    {
+      "t": 9.5,
+      "rms": 0.0543
+    },
+    {
+      "t": 10.0,
+      "rms": 0.0966
+    },
+    {
+      "t": 10.5,
+      "rms": 0.03689
+    }
+  ],
+  "transcript": {
+    "language": "en",
+    "text": "Look at the city traffic. Cars and trucks move on the road. A red car stops at the traffic light. Buses wait for passengers. Drivers should follow road signs and keep a safe distance.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.6,
+        "text": "Look at the city traffic."
+      },
+      {
+        "start": 1.6,
+        "end": 3.76,
+        "text": "Cars and trucks move on the road."
+      },
+      {
+        "start": 3.76,
+        "end": 6.12,
+        "text": "A red car stops at the traffic light."
+      },
+      {
+        "start": 6.12,
+        "end": 8.0,
+        "text": "Buses wait for passengers."
+      },
+      {
+        "start": 8.0,
+        "end": 11.08,
+        "text": "Drivers should follow road signs and keep a safe distance."
+      }
+    ],
+    "empty": false,
+    "model": "base"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "video_id": "bbb_wiki",
+  "thresholds": {
+    "rms_z": 1.5,
+    "obj_z": 1.3,
+    "min_gap": 2.0
+  },
+  "stats": {
+    "n_events": 20,
+    "by_type": {
+      "loud": 5,
+      "scene_change": 9,
+      "objects_peak": 3,
+      "first_object": 3
+    },
+    "top_objects": {
+      "sheep": 7,
+      "dog": 6,
+      "bird": 5,
+      "cat": 2
+    },
+    "transcript_empty": true,
+    "duration": 60.0
+  },
+  "events": [
+    {
+      "t": 14.0,
+      "type": "loud",
+      "label": "громкий момент (z=1.85)",
+      "score": 1.85
+    },
+    {
+      "t": 14.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: sheep",
+      "score": 0.8
+    },
+    {
+      "t": 15.0,
+      "type": "objects_peak",
+      "label": "много объектов (2)",
+      "score": 2.8
+    },
+    {
+      "t": 17.0,
+      "type": "loud",
+      "label": "громкий момент (z=1.67)",
+      "score": 1.67
+    },
+    {
+      "t": 17.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: пусто",
+      "score": 0.8
+    },
+    {
+      "t": 19.0,
+      "type": "loud",
+      "label": "громкий момент (z=2.61)",
+      "score": 2.61
+    },
+    {
+      "t": 21.0,
+      "type": "loud",
+      "label": "громкий момент (z=2.2)",
+      "score": 2.2
+    },
+    {
+      "t": 21.0,
+      "type": "first_object",
+      "label": "появился объект: bird",
+      "score": 1.0,
+      "cls": "bird"
+    },
+    {
+      "t": 21.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: bird",
+      "score": 0.8
+    },
+    {
+      "t": 24.0,
+      "type": "loud",
+      "label": "громкий момент (z=2.09)",
+      "score": 2.09
+    },
+    {
+      "t": 26.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: пусто",
+      "score": 0.8
+    },
+    {
+      "t": 41.0,
+      "type": "first_object",
+      "label": "появился объект: dog",
+      "score": 1.0,
+      "cls": "dog"
+    },
+    {
+      "t": 41.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: dog",
+      "score": 0.8
+    },
+    {
+      "t": 45.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: пусто",
+      "score": 0.8
+    },
+    {
+      "t": 50.0,
+      "type": "objects_peak",
+      "label": "много объектов (2)",
+      "score": 2.8
+    },
+    {
+      "t": 50.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: dog",
+      "score": 0.8
+    },
+    {
+      "t": 53.0,
+      "type": "objects_peak",
+      "label": "много объектов (2)",
+      "score": 2.8
+    },
+    {
+      "t": 53.0,
+      "type": "first_object",
+      "label": "появился объект: cat",
+      "score": 1.0,
+      "cls": "cat"
+    },
+    {
+      "t": 53.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: cat, sheep",
+      "score": 0.8
+    },
+    {
+      "t": 58.0,
+      "type": "scene_change",
+      "label": "смена набора объектов: sheep",
+      "score": 0.8
+    }
+  ]
+}

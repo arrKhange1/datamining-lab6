@@ -1,0 +1,142 @@
+{
+  "video_id": "local_cars",
+  "model": "yolov8n.pt",
+  "conf": 0.4,
+  "iou": 0.5,
+  "n_frames": 22,
+  "class_counts": {},
+  "frames": [
+    {
+      "t": 0.0,
+      "file": "frame_00000_t0.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 0.5,
+      "file": "frame_00001_t0.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 1.0,
+      "file": "frame_00002_t1.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 1.5,
+      "file": "frame_00003_t1.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 2.0,
+      "file": "frame_00004_t2.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 2.5,
+      "file": "frame_00005_t2.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 3.0,
+      "file": "frame_00006_t3.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 3.5,
+      "file": "frame_00007_t3.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 4.0,
+      "file": "frame_00008_t4.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 4.5,
+      "file": "frame_00009_t4.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 5.0,
+      "file": "frame_00010_t5.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 5.5,
+      "file": "frame_00011_t5.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 6.0,
+      "file": "frame_00012_t6.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 6.5,
+      "file": "frame_00013_t6.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 7.0,
+      "file": "frame_00014_t7.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 7.5,
+      "file": "frame_00015_t7.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 8.0,
+      "file": "frame_00016_t8.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 8.5,
+      "file": "frame_00017_t8.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 9.0,
+      "file": "frame_00018_t9.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 9.5,
+      "file": "frame_00019_t9.50.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 10.0,
+      "file": "frame_00020_t10.00.jpg",
+      "objects": [],
+      "n": 0
+    },
+    {
+      "t": 10.5,
+      "file": "frame_00021_t10.50.jpg",
+      "objects": [],
+      "n": 0
+    }
+  ]
+}

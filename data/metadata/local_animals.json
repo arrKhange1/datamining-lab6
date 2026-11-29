@@ -1,0 +1,29 @@
+{
+  "id": "local_animals",
+  "url": null,
+  "note": "локальный: животные в лесу, речь про природу",
+  "title": "локальный: животные в лесу, речь про природу",
+  "description": "локальный: животные в лесу, речь про природу",
+  "tags": [],
+  "category": null,
+  "views": null,
+  "likes": null,
+  "tech": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "codec_name": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 10.0,
+    "duration": 8.8,
+    "bit_rate": 79351,
+    "audio_codec": "aac",
+    "size_bytes": 87287
+  },
+  "video_path": "/Users/admin/datamining-lab6/data/videos/local_animals.mp4",
+  "sample_fps": 2.0,
+  "audio_path": "/Users/admin/datamining-lab6/data/audio/local_animals.wav",
+  "frames_dir": "/Users/admin/datamining-lab6/data/frames/local_animals",
+  "transcript_empty": false,
+  "transcript_lang": "en"
+}

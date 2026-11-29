@@ -1,0 +1,106 @@
+{
+  "video_id": "local_animals",
+  "sample_rate": 16000,
+  "rms": [
+    {
+      "t": 0.0,
+      "rms": 0.21136
+    },
+    {
+      "t": 0.5,
+      "rms": 0.06877
+    },
+    {
+      "t": 1.0,
+      "rms": 0.15423
+    },
+    {
+      "t": 1.5,
+      "rms": 0.09688
+    },
+    {
+      "t": 2.0,
+      "rms": 0.03456
+    },
+    {
+      "t": 2.5,
+      "rms": 0.12884
+    },
+    {
+      "t": 3.0,
+      "rms": 0.14746
+    },
+    {
+      "t": 3.5,
+      "rms": 0.09727
+    },
+    {
+      "t": 4.0,
+      "rms": 0.03077
+    },
+    {
+      "t": 4.5,
+      "rms": 0.08282
+    },
+    {
+      "t": 5.0,
+      "rms": 0.12018
+    },
+    {
+      "t": 5.5,
+      "rms": 0.09234
+    },
+    {
+      "t": 6.0,
+      "rms": 0.0115
+    },
+    {
+      "t": 6.5,
+      "rms": 0.16169
+    },
+    {
+      "t": 7.0,
+      "rms": 0.08681
+    },
+    {
+      "t": 7.5,
+      "rms": 0.13902
+    },
+    {
+      "t": 8.0,
+      "rms": 0.08707
+    },
+    {
+      "t": 8.5,
+      "rms": 0.05847
+    }
+  ],
+  "transcript": {
+    "language": "en",
+    "text": "In the forest we see a rabbit and a bird. The dog runs across the grass. A cat sits on a stone. Animals look for food and water near the river.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.76,
+        "text": "In the forest we see a rabbit and a bird."
+      },
+      {
+        "start": 2.76,
+        "end": 4.8,
+        "text": "The dog runs across the grass."
+      },
+      {
+        "start": 4.8,
+        "end": 6.64,
+        "text": "A cat sits on a stone."
+      },
+      {
+        "start": 6.64,
+        "end": 9.08,
+        "text": "Animals look for food and water near the river."
+      }
+    ],
+    "empty": false,
+    "model": "base"
+  }
+}

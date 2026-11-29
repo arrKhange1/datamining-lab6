@@ -1,0 +1,139 @@
+{
+  "video_id": "local_space",
+  "sample_rate": 16000,
+  "rms": [
+    {
+      "t": 0.0,
+      "rms": 0.13268
+    },
+    {
+      "t": 0.5,
+      "rms": 0.14656
+    },
+    {
+      "t": 1.0,
+      "rms": 0.07393
+    },
+    {
+      "t": 1.5,
+      "rms": 0.0082
+    },
+    {
+      "t": 2.0,
+      "rms": 0.11741
+    },
+    {
+      "t": 2.5,
+      "rms": 0.1047
+    },
+    {
+      "t": 3.0,
+      "rms": 0.10562
+    },
+    {
+      "t": 3.5,
+      "rms": 0.05422
+    },
+    {
+      "t": 4.0,
+      "rms": 0.07311
+    },
+    {
+      "t": 4.5,
+      "rms": 0.17436
+    },
+    {
+      "t": 5.0,
+      "rms": 0.17721
+    },
+    {
+      "t": 5.5,
+      "rms": 0.10343
+    },
+    {
+      "t": 6.0,
+      "rms": 0.00452
+    },
+    {
+      "t": 6.5,
+      "rms": 0.12659
+    },
+    {
+      "t": 7.0,
+      "rms": 0.1457
+    },
+    {
+      "t": 7.5,
+      "rms": 0.13701
+    },
+    {
+      "t": 8.0,
+      "rms": 0.12241
+    },
+    {
+      "t": 8.5,
+      "rms": 0.08433
+    },
+    {
+      "t": 9.0,
+      "rms": 0.06708
+    },
+    {
+      "t": 9.5,
+      "rms": 0.06813
+    },
+    {
+      "t": 10.0,
+      "rms": 0.12681
+    },
+    {
+      "t": 10.5,
+      "rms": 0.14349
+    },
+    {
+      "t": 11.0,
+      "rms": 0.1106
+    },
+    {
+      "t": 11.5,
+      "rms": 0.08539
+    },
+    {
+      "t": 12.0,
+      "rms": 0.01833
+    }
+  ],
+  "transcript": {
+    "language": "en",
+    "text": "The rocket stands on the launch pad. Engines start with a loud roar. Smoke and fire appear under the rocket. The spacecraft leaves the earth and flies into space. Astronauts check the orbit and solar panels.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.08,
+        "text": "The rocket stands on the launch pad."
+      },
+      {
+        "start": 2.08,
+        "end": 4.28,
+        "text": "Engines start with a loud roar."
+      },
+      {
+        "start": 4.28,
+        "end": 6.6,
+        "text": "Smoke and fire appear under the rocket."
+      },
+      {
+        "start": 6.6,
+        "end": 9.88,
+        "text": "The spacecraft leaves the earth and flies into space."
+      },
+      {
+        "start": 9.88,
+        "end": 12.28,
+        "text": "Astronauts check the orbit and solar panels."
+      }
+    ],
+    "empty": false,
+    "model": "base"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "movie_300",
+  "url": "https://media.w3.org/2010/05/video/movie_300.mp4",
+  "note": "короткий тестовый ролик w3c",
+  "title": "короткий тестовый ролик w3c",
+  "description": "короткий тестовый ролик w3c",
+  "tags": [],
+  "category": null,
+  "views": null,
+  "likes": null,
+  "tech": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "codec_name": "h264",
+    "width": 320,
+    "height": 240,
+    "fps": 24.0,
+    "duration": 60.0,
+    "bit_rate": 92690,
+    "audio_codec": "aac",
+    "size_bytes": 695180
+  },
+  "video_path": "/Users/admin/datamining-lab6/data/videos/movie_300.mp4",
+  "sample_fps": 1.0,
+  "audio_path": "/Users/admin/datamining-lab6/data/audio/movie_300.wav",
+  "frames_dir": "/Users/admin/datamining-lab6/data/frames/movie_300",
+  "transcript_empty": true,
+  "transcript_lang": "nn"
+}

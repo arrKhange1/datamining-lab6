@@ -1,0 +1,471 @@
+{
+  "video_id": "local_cooking",
+  "model": "yolov8n.pt",
+  "conf": 0.4,
+  "iou": 0.5,
+  "n_frames": 27,
+  "class_counts": {
+    "sports ball": 27
+  },
+  "frames": [
+    {
+      "t": 0.0,
+      "file": "frame_00000_t0.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.606,
+          "xyxy": [
+            5.56,
+            105.46,
+            76.77,
+            176.48
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 0.5,
+      "file": "frame_00001_t0.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.469,
+          "xyxy": [
+            45.1,
+            124.35,
+            116.23,
+            195.18
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 1.0,
+      "file": "frame_00002_t1.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.475,
+          "xyxy": [
+            85.29,
+            138.47,
+            156.64,
+            209.6
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 1.5,
+      "file": "frame_00003_t1.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.632,
+          "xyxy": [
+            125.29,
+            144.47,
+            196.15,
+            215.4
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 2.0,
+      "file": "frame_00004_t2.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.671,
+          "xyxy": [
+            165.18,
+            141.32,
+            236.5,
+            212.0
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 2.5,
+      "file": "frame_00005_t2.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.466,
+          "xyxy": [
+            205.12,
+            128.05,
+            276.06,
+            199.52
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 3.0,
+      "file": "frame_00006_t3.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.656,
+          "xyxy": [
+            245.23,
+            110.59,
+            316.67,
+            181.27
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 3.5,
+      "file": "frame_00007_t3.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.623,
+          "xyxy": [
+            285.04,
+            91.42,
+            355.85,
+            162.53
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 4.0,
+      "file": "frame_00008_t4.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.735,
+          "xyxy": [
+            325.35,
+            75.49,
+            396.63,
+            146.61
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 4.5,
+      "file": "frame_00009_t4.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.517,
+          "xyxy": [
+            365.08,
+            66.5,
+            436.29,
+            137.54
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 5.0,
+      "file": "frame_00010_t5.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.657,
+          "xyxy": [
+            405.38,
+            67.13,
+            476.36,
+            138.71
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 5.5,
+      "file": "frame_00011_t5.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.565,
+          "xyxy": [
+            445.03,
+            77.55,
+            515.95,
+            148.43
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 6.0,
+      "file": "frame_00012_t6.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.666,
+          "xyxy": [
+            485.43,
+            94.58,
+            556.54,
+            165.22
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 6.5,
+      "file": "frame_00013_t6.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.688,
+          "xyxy": [
+            525.54,
+            113.75,
+            596.08,
+            184.28
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 7.0,
+      "file": "frame_00014_t7.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.555,
+          "xyxy": [
+            5.45,
+            131.45,
+            76.23,
+            202.61
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 7.5,
+      "file": "frame_00015_t7.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.473,
+          "xyxy": [
+            44.6,
+            142.38,
+            115.96,
+            213.21
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 8.0,
+      "file": "frame_00016_t8.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.522,
+          "xyxy": [
+            85.26,
+            144.25,
+            156.6,
+            214.95
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 8.5,
+      "file": "frame_00017_t8.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.638,
+          "xyxy": [
+            124.94,
+            135.96,
+            196.3,
+            207.3
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 9.0,
+      "file": "frame_00018_t9.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.798,
+          "xyxy": [
+            165.38,
+            121.53,
+            236.73,
+            192.18
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 9.5,
+      "file": "frame_00019_t9.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.715,
+          "xyxy": [
+            205.21,
+            102.53,
+            276.19,
+            173.41
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 10.0,
+      "file": "frame_00020_t10.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.784,
+          "xyxy": [
+            245.22,
+            83.87,
+            317.13,
+            155.62
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 10.5,
+      "file": "frame_00021_t10.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.716,
+          "xyxy": [
+            285.08,
+            70.56,
+            355.95,
+            141.82
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 11.0,
+      "file": "frame_00022_t11.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.637,
+          "xyxy": [
+            325.28,
+            66.08,
+            396.39,
+            137.77
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 11.5,
+      "file": "frame_00023_t11.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.693,
+          "xyxy": [
+            365.33,
+            70.61,
+            436.2,
+            141.57
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 12.0,
+      "file": "frame_00024_t12.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.717,
+          "xyxy": [
+            405.24,
+            84.01,
+            477.02,
+            155.57
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 12.5,
+      "file": "frame_00025_t12.50.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.614,
+          "xyxy": [
+            445.15,
+            103.11,
+            516.22,
+            174.4
+          ]
+        }
+      ],
+      "n": 1
+    },
+    {
+      "t": 13.0,
+      "file": "frame_00026_t13.00.jpg",
+      "objects": [
+        {
+          "cls": "sports ball",
+          "conf": 0.779,
+          "xyxy": [
+            485.47,
+            121.33,
+            556.89,
+            192.24
+          ]
+        }
+      ],
+      "n": 1
+    }
+  ]
+}

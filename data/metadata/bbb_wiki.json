@@ -1,0 +1,29 @@
+{
+  "id": "bbb_wiki",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Big_Buck_Bunny_4K.webm/Big_Buck_Bunny_4K.webm.480p.vp9.webm",
+  "note": "мультфильм big buck bunny: животные",
+  "title": "мультфильм big buck bunny: животные",
+  "description": "мультфильм big buck bunny: животные",
+  "tags": [],
+  "category": null,
+  "views": null,
+  "likes": null,
+  "tech": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "codec_name": "h264",
+    "width": 854,
+    "height": 480,
+    "fps": 60.0,
+    "duration": 60.0,
+    "bit_rate": 1124482,
+    "audio_codec": "aac",
+    "size_bytes": 8433615
+  },
+  "video_path": "/Users/admin/datamining-lab6/data/videos/bbb_wiki.mp4",
+  "sample_fps": 1.0,
+  "audio_path": "/Users/admin/datamining-lab6/data/audio/bbb_wiki.wav",
+  "frames_dir": "/Users/admin/datamining-lab6/data/frames/bbb_wiki",
+  "transcript_empty": true,
+  "transcript_lang": "en"
+}

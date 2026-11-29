@@ -1,0 +1,68 @@
+{
+  "video_id": "local_sports",
+  "thresholds": {
+    "rms_z": 1.5,
+    "obj_z": 1.3,
+    "min_gap": 2.0
+  },
+  "stats": {
+    "n_events": 7,
+    "by_type": {
+      "speech": 4,
+      "scene_change": 3
+    },
+    "top_objects": {
+      "sports ball": 13
+    },
+    "transcript_empty": false,
+    "duration": 8.7
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "type": "speech",
+      "label": "The football match starts on the green field.",
+      "score": 0.5,
+      "end": 2.62
+    },
+    {
+      "t": 0.5,
+      "type": "scene_change",
+      "label": "смена набора объектов: пусто",
+      "score": 0.8
+    },
+    {
+      "t": 2.62,
+      "type": "speech",
+      "label": "Players pass the ball and run fast.",
+      "score": 0.5,
+      "end": 5.28
+    },
+    {
+      "t": 5.28,
+      "type": "speech",
+      "label": "The goalkeeper catches the ball.",
+      "score": 0.5,
+      "end": 7.2
+    },
+    {
+      "t": 5.5,
+      "type": "scene_change",
+      "label": "смена набора объектов: пусто",
+      "score": 0.8
+    },
+    {
+      "t": 7.2,
+      "type": "speech",
+      "label": "Fans cheer in the stadium.",
+      "score": 0.5,
+      "end": 8.84
+    },
+    {
+      "t": 7.5,
+      "type": "scene_change",
+      "label": "смена набора объектов: пусто",
+      "score": 0.8
+    }
+  ]
+}

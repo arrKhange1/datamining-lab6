@@ -1,0 +1,152 @@
+{
+  "video_id": "local_cooking",
+  "sample_rate": 16000,
+  "rms": [
+    {
+      "t": 0.0,
+      "rms": 0.16909
+    },
+    {
+      "t": 0.5,
+      "rms": 0.0964
+    },
+    {
+      "t": 1.0,
+      "rms": 0.03129
+    },
+    {
+      "t": 1.5,
+      "rms": 0.12698
+    },
+    {
+      "t": 2.0,
+      "rms": 0.1748
+    },
+    {
+      "t": 2.5,
+      "rms": 0.08472
+    },
+    {
+      "t": 3.0,
+      "rms": 0.05653
+    },
+    {
+      "t": 3.5,
+      "rms": 0.09676
+    },
+    {
+      "t": 4.0,
+      "rms": 0.0027
+    },
+    {
+      "t": 4.5,
+      "rms": 0.15811
+    },
+    {
+      "t": 5.0,
+      "rms": 0.10219
+    },
+    {
+      "t": 5.5,
+      "rms": 0.10163
+    },
+    {
+      "t": 6.0,
+      "rms": 0.02628
+    },
+    {
+      "t": 6.5,
+      "rms": 0.10765
+    },
+    {
+      "t": 7.0,
+      "rms": 0.12896
+    },
+    {
+      "t": 7.5,
+      "rms": 0.02413
+    },
+    {
+      "t": 8.0,
+      "rms": 0.14402
+    },
+    {
+      "t": 8.5,
+      "rms": 0.17313
+    },
+    {
+      "t": 9.0,
+      "rms": 0.09572
+    },
+    {
+      "t": 9.5,
+      "rms": 0.15013
+    },
+    {
+      "t": 10.0,
+      "rms": 0.11444
+    },
+    {
+      "t": 10.5,
+      "rms": 0.08119
+    },
+    {
+      "t": 11.0,
+      "rms": 0.08831
+    },
+    {
+      "t": 11.5,
+      "rms": 0.08092
+    },
+    {
+      "t": 12.0,
+      "rms": 0.11051
+    },
+    {
+      "t": 12.5,
+      "rms": 0.09908
+    },
+    {
+      "t": 13.0,
+      "rms": 0.06947
+    }
+  ],
+  "transcript": {
+    "language": "en",
+    "text": "Today we cook pasta. Boil water in a pot, add salt. Put spaghetti into the boiling water. Stir the pasta. Prepare tomato sauce with garlic and olive oil. Mix pasta with sauce and serve hot.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.88,
+        "text": "Today we cook pasta."
+      },
+      {
+        "start": 1.88,
+        "end": 4.52,
+        "text": "Boil water in a pot, add salt."
+      },
+      {
+        "start": 4.52,
+        "end": 6.72,
+        "text": "Put spaghetti into the boiling water."
+      },
+      {
+        "start": 6.72,
+        "end": 8.2,
+        "text": "Stir the pasta."
+      },
+      {
+        "start": 8.2,
+        "end": 11.36,
+        "text": "Prepare tomato sauce with garlic and olive oil."
+      },
+      {
+        "start": 11.36,
+        "end": 13.6,
+        "text": "Mix pasta with sauce and serve hot."
+      }
+    ],
+    "empty": false,
+    "model": "base"
+  }
+}

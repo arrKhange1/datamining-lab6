@@ -1,0 +1,29 @@
+{
+  "id": "bunny_trailer",
+  "url": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+  "note": "мультфильм: кролик, животные, природа",
+  "title": "мультфильм: кролик, животные, природа",
+  "description": "мультфильм: кролик, животные, природа",
+  "tags": [],
+  "category": null,
+  "views": null,
+  "likes": null,
+  "tech": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "codec_name": "h264",
+    "width": 853,
+    "height": 480,
+    "fps": 25.031,
+    "duration": 33.003,
+    "bit_rate": 2679509,
+    "audio_codec": "aac",
+    "size_bytes": 11053871
+  },
+  "video_path": "/Users/admin/datamining-lab6/data/videos/bunny_trailer.mp4",
+  "sample_fps": 1.0,
+  "audio_path": "/Users/admin/datamining-lab6/data/audio/bunny_trailer.wav",
+  "frames_dir": "/Users/admin/datamining-lab6/data/frames/bunny_trailer",
+  "transcript_empty": false,
+  "transcript_lang": "en"
+}

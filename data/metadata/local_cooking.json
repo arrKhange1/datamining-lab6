@@ -1,0 +1,29 @@
+{
+  "id": "local_cooking",
+  "url": null,
+  "note": "локальный: готовка пасты, речь про еду",
+  "title": "локальный: готовка пасты, речь про еду",
+  "description": "локальный: готовка пасты, речь про еду",
+  "tags": [],
+  "category": null,
+  "views": null,
+  "likes": null,
+  "tech": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "codec_name": "h264",
+    "width": 640,
+    "height": 360,
+    "fps": 10.0,
+    "duration": 13.4,
+    "bit_rate": 79665,
+    "audio_codec": "aac",
+    "size_bytes": 133439
+  },
+  "video_path": "/Users/admin/datamining-lab6/data/videos/local_cooking.mp4",
+  "sample_fps": 2.0,
+  "audio_path": "/Users/admin/datamining-lab6/data/audio/local_cooking.wav",
+  "frames_dir": "/Users/admin/datamining-lab6/data/frames/local_cooking",
+  "transcript_empty": false,
+  "transcript_lang": "en"
+}

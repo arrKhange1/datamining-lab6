@@ -1,0 +1,71 @@
+{
+  "video_id": "tram_ride",
+  "thresholds": {
+    "rms_z": 1.5,
+    "obj_z": 1.3,
+    "min_gap": 2.0
+  },
+  "stats": {
+    "n_events": 7,
+    "by_type": {
+      "speech": 2,
+      "objects_peak": 1,
+      "first_object": 1,
+      "scene_change": 2,
+      "loud": 1
+    },
+    "top_objects": {
+      "train": 18,
+      "person": 2
+    },
+    "transcript_empty": false,
+    "duration": 12.042
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "type": "speech",
+      "label": "усのノー dist loion",
+      "score": 0.5,
+      "end": 6.0
+    },
+    {
+      "t": 3.36,
+      "type": "objects_peak",
+      "label": "много объектов (2)",
+      "score": 2.14
+    },
+    {
+      "t": 3.36,
+      "type": "first_object",
+      "label": "появился объект: person",
+      "score": 1.0,
+      "cls": "person"
+    },
+    {
+      "t": 3.36,
+      "type": "scene_change",
+      "label": "смена набора объектов: person, train",
+      "score": 0.8
+    },
+    {
+      "t": 3.5,
+      "type": "loud",
+      "label": "громкий момент (z=1.72)",
+      "score": 1.72
+    },
+    {
+      "t": 8.64,
+      "type": "scene_change",
+      "label": "смена набора объектов: пусто",
+      "score": 0.8
+    },
+    {
+      "t": 14.0,
+      "type": "speech",
+      "label": "私の私は伝え着沢の闇を一臨にしています。",
+      "score": 0.5,
+      "end": 23.06
+    }
+  ]
+}

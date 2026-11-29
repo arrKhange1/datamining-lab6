@@ -1,0 +1,587 @@
+{
+  "n_docs": 10,
+  "n_topics": 3,
+  "docs": [
+    {
+      "id": "bbb_wiki",
+      "title": "мультфильм big buck bunny: животные",
+      "note": "мультфильм big buck bunny: животные",
+      "cluster": 0,
+      "empty_transcript": true
+    },
+    {
+      "id": "bunny_trailer",
+      "title": "мультфильм: кролик, животные, природа",
+      "note": "мультфильм: кролик, животные, природа",
+      "cluster": 0,
+      "empty_transcript": false
+    },
+    {
+      "id": "local_animals",
+      "title": "локальный: животные в лесу, речь про природу",
+      "note": "локальный: животные в лесу, речь про природу",
+      "cluster": 1,
+      "empty_transcript": false
+    },
+    {
+      "id": "local_cars",
+      "title": "локальный: дорога и машины, речь про транспорт",
+      "note": "локальный: дорога и машины, речь про транспорт",
+      "cluster": 1,
+      "empty_transcript": false
+    },
+    {
+      "id": "local_cooking",
+      "title": "локальный: готовка пасты, речь про еду",
+      "note": "локальный: готовка пасты, речь про еду",
+      "cluster": 2,
+      "empty_transcript": false
+    },
+    {
+      "id": "local_space",
+      "title": "локальный: космос и ракета, речь про запуск",
+      "note": "локальный: космос и ракета, речь про запуск",
+      "cluster": 1,
+      "empty_transcript": false
+    },
+    {
+      "id": "local_sports",
+      "title": "локальный: футбол, речь про спорт",
+      "note": "локальный: футбол, речь про спорт",
+      "cluster": 2,
+      "empty_transcript": false
+    },
+    {
+      "id": "movie_300",
+      "title": "короткий тестовый ролик w3c",
+      "note": "короткий тестовый ролик w3c",
+      "cluster": 1,
+      "empty_transcript": true
+    },
+    {
+      "id": "sintel_trailer",
+      "title": "мультфильм: люди, бой, дракон",
+      "note": "мультфильм: люди, бой, дракон",
+      "cluster": 0,
+      "empty_transcript": false
+    },
+    {
+      "id": "tram_ride",
+      "title": "трамвай / город / люди",
+      "note": "трамвай / город / люди",
+      "cluster": 1,
+      "empty_transcript": false
+    }
+  ],
+  "methods": {
+    "nmf": {
+      "keywords": [
+        {
+          "topic": 0,
+          "words": [
+            {
+              "word": "ball",
+              "weight": 0.847943045797794
+            },
+            {
+              "word": "sports",
+              "weight": 0.7905957585680367
+            },
+            {
+              "word": "футбол",
+              "weight": 0.10116950262003371
+            },
+            {
+              "word": "спорт",
+              "weight": 0.10116950262003371
+            },
+            {
+              "word": "речь",
+              "weight": 0.0884861236043157
+            },
+            {
+              "word": "про",
+              "weight": 0.0884861236043157
+            },
+            {
+              "word": "локальный",
+              "weight": 0.0884861236043157
+            },
+            {
+              "word": "готовка",
+              "weight": 0.05461352759563993
+            },
+            {
+              "word": "еду",
+              "weight": 0.05461352759563993
+            },
+            {
+              "word": "пасты",
+              "weight": 0.05461352759563993
+            }
+          ]
+        },
+        {
+          "topic": 1,
+          "words": [
+            {
+              "word": "person",
+              "weight": 0.7081078935341426
+            },
+            {
+              "word": "bird",
+              "weight": 0.6020946554156091
+            },
+            {
+              "word": "мультфильм",
+              "weight": 0.31099759224604656
+            },
+            {
+              "word": "sheep",
+              "weight": 0.2757246414865177
+            },
+            {
+              "word": "животные",
+              "weight": 0.243101239031042
+            },
+            {
+              "word": "кролик",
+              "weight": 0.21087267561019546
+            },
+            {
+              "word": "природа",
+              "weight": 0.21087267561019546
+            },
+            {
+              "word": "dog",
+              "weight": 0.18717010374857437
+            },
+            {
+              "word": "bunny",
+              "weight": 0.10888121901965718
+            },
+            {
+              "word": "buck",
+              "weight": 0.10888121901965718
+            }
+          ]
+        },
+        {
+          "topic": 2,
+          "words": [
+            {
+              "word": "frisbee",
+              "weight": 0.35568142916117945
+            },
+            {
+              "word": "про",
+              "weight": 0.314540220039303
+            },
+            {
+              "word": "речь",
+              "weight": 0.314540220039303
+            },
+            {
+              "word": "локальный",
+              "weight": 0.314540220039303
+            },
+            {
+              "word": "транспорт",
+              "weight": 0.2399419578260846
+            },
+            {
+              "word": "машины",
+              "weight": 0.2399419578260846
+            },
+            {
+              "word": "дорога",
+              "weight": 0.2399419578260846
+            },
+            {
+              "word": "ракета",
+              "weight": 0.22992318581721674
+            },
+            {
+              "word": "запуск",
+              "weight": 0.22992318581721674
+            },
+            {
+              "word": "космос",
+              "weight": 0.22992318581721674
+            }
+          ]
+        }
+      ],
+      "doc_topics": [
+        {
+          "id": "bbb_wiki",
+          "weights": [
+            0.0,
+            0.4831,
+            0.0025
+          ],
+          "main": 1
+        },
+        {
+          "id": "bunny_trailer",
+          "weights": [
+            0.0,
+            0.7572,
+            0.0
+          ],
+          "main": 1
+        },
+        {
+          "id": "local_animals",
+          "weights": [
+            0.0,
+            0.067,
+            0.4118
+          ],
+          "main": 2
+        },
+        {
+          "id": "local_cars",
+          "weights": [
+            0.0016,
+            0.0,
+            0.6777
+          ],
+          "main": 2
+        },
+        {
+          "id": "local_cooking",
+          "weights": [
+            0.8207,
+            0.0,
+            0.0
+          ],
+          "main": 0
+        },
+        {
+          "id": "local_space",
+          "weights": [
+            0.0041,
+            0.0,
+            0.6515
+          ],
+          "main": 2
+        },
+        {
+          "id": "local_sports",
+          "weights": [
+            0.8189,
+            0.0,
+            0.0215
+          ],
+          "main": 0
+        },
+        {
+          "id": "movie_300",
+          "weights": [
+            0.0,
+            0.0,
+            0.1538
+          ],
+          "main": 2
+        },
+        {
+          "id": "sintel_trailer",
+          "weights": [
+            0.0,
+            0.6564,
+            0.0
+          ],
+          "main": 1
+        },
+        {
+          "id": "tram_ride",
+          "weights": [
+            0.0,
+            0.1205,
+            0.0
+          ],
+          "main": 1
+        }
+      ]
+    },
+    "lda": {
+      "keywords": [
+        {
+          "topic": 0,
+          "words": [
+            {
+              "word": "ball",
+              "weight": 42.333169730741915
+            },
+            {
+              "word": "sports",
+              "weight": 40.33317282467092
+            },
+            {
+              "word": "person",
+              "weight": 25.32976658684047
+            },
+            {
+              "word": "train",
+              "weight": 18.33293521699121
+            },
+            {
+              "word": "bird",
+              "weight": 11.815681556523181
+            },
+            {
+              "word": "люди",
+              "weight": 6.333013526554994
+            },
+            {
+              "word": "локальный",
+              "weight": 6.3287907072294365
+            },
+            {
+              "word": "про",
+              "weight": 6.3287907072294365
+            },
+            {
+              "word": "речь",
+              "weight": 6.3287907072294365
+            },
+            {
+              "word": "мультфильм",
+              "weight": 5.766865622897154
+            }
+          ]
+        },
+        {
+          "topic": 1,
+          "words": [
+            {
+              "word": "frisbee",
+              "weight": 18.33317279162727
+            },
+            {
+              "word": "речь",
+              "weight": 9.337571975630148
+            },
+            {
+              "word": "локальный",
+              "weight": 9.337571975630148
+            },
+            {
+              "word": "про",
+              "weight": 9.337571975630148
+            },
+            {
+              "word": "животные",
+              "weight": 9.256466923209917
+            },
+            {
+              "word": "sheep",
+              "weight": 8.314939024301946
+            },
+            {
+              "word": "bird",
+              "weight": 7.850511311104081
+            },
+            {
+              "word": "dog",
+              "weight": 7.333097989689955
+            },
+            {
+              "word": "мультфильм",
+              "weight": 3.8993307466051195
+            },
+            {
+              "word": "природу",
+              "weight": 3.3331657450760455
+            }
+          ]
+        },
+        {
+          "topic": 2,
+          "words": [
+            {
+              "word": "w3c",
+              "weight": 3.3332613966939477
+            },
+            {
+              "word": "тестовый",
+              "weight": 3.3332613966939477
+            },
+            {
+              "word": "ролик",
+              "weight": 3.3332613966939477
+            },
+            {
+              "word": "короткий",
+              "weight": 3.3332613966939477
+            },
+            {
+              "word": "light",
+              "weight": 1.336707936339217
+            },
+            {
+              "word": "traffic",
+              "weight": 1.3354391597987822
+            },
+            {
+              "word": "животные",
+              "weight": 0.3338392167904478
+            },
+            {
+              "word": "music",
+              "weight": 0.33382064498525704
+            },
+            {
+              "word": "umbrella",
+              "weight": 0.33382064498525704
+            },
+            {
+              "word": "cow",
+              "weight": 0.33382064498525704
+            }
+          ]
+        }
+      ],
+      "coherence_c_v": 0.322439439585023,
+      "doc_topics": [
+        {
+          "id": "bbb_wiki",
+          "weights": [
+            0.0096,
+            0.9811,
+            0.0093
+          ],
+          "main": 1
+        },
+        {
+          "id": "bunny_trailer",
+          "weights": [
+            0.7741,
+            0.2147,
+            0.0112
+          ],
+          "main": 0
+        },
+        {
+          "id": "local_animals",
+          "weights": [
+            0.0063,
+            0.9875,
+            0.0062
+          ],
+          "main": 1
+        },
+        {
+          "id": "local_cars",
+          "weights": [
+            0.0081,
+            0.9837,
+            0.0083
+          ],
+          "main": 1
+        },
+        {
+          "id": "local_cooking",
+          "weights": [
+            0.9931,
+            0.0035,
+            0.0034
+          ],
+          "main": 0
+        },
+        {
+          "id": "local_space",
+          "weights": [
+            0.0079,
+            0.9842,
+            0.0079
+          ],
+          "main": 1
+        },
+        {
+          "id": "local_sports",
+          "weights": [
+            0.9881,
+            0.0061,
+            0.0058
+          ],
+          "main": 0
+        },
+        {
+          "id": "movie_300",
+          "weights": [
+            0.0222,
+            0.0224,
+            0.9553
+          ],
+          "main": 2
+        },
+        {
+          "id": "sintel_trailer",
+          "weights": [
+            0.9879,
+            0.0061,
+            0.006
+          ],
+          "main": 0
+        },
+        {
+          "id": "tram_ride",
+          "weights": [
+            0.9791,
+            0.0104,
+            0.0105
+          ],
+          "main": 0
+        }
+      ]
+    }
+  },
+  "kmeans": {
+    "k": 3,
+    "silhouette": 0.19493425503539502,
+    "labels": [
+      {
+        "id": "bbb_wiki",
+        "cluster": 0
+      },
+      {
+        "id": "bunny_trailer",
+        "cluster": 0
+      },
+      {
+        "id": "local_animals",
+        "cluster": 1
+      },
+      {
+        "id": "local_cars",
+        "cluster": 1
+      },
+      {
+        "id": "local_cooking",
+        "cluster": 2
+      },
+      {
+        "id": "local_space",
+        "cluster": 1
+      },
+      {
+        "id": "local_sports",
+        "cluster": 2
+      },
+      {
+        "id": "movie_300",
+        "cluster": 1
+      },
+      {
+        "id": "sintel_trailer",
+        "cluster": 0
+      },
+      {
+        "id": "tram_ride",
+        "cluster": 1
+      }
+    ]
+  }
+}
